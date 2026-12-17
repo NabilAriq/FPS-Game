@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Duck Hunt — Gyro Light Gun</title>
+  <script type="module" crossorigin src="/assets/index-xTcQSHOF.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BHfjRANi.css">
+</head>
+<body>
+<div id="app">
+<div class="screen pc-screen active" id="pc-screen">
+<canvas id="gameCanvas"></canvas>
+<div class="overlay">
+<div class="panel">
+<div class="peer-id">Room ID: <span id="peerId">—</span></div>
+<canvas id="qrCanvas" width="260" height="260"></canvas>
+<p class="hint">Scan with your phone to control</p>
+</div>
+</div>
+</div>
+<div class="screen ctrl-screen" id="ctrl-screen">
+<div class="ctrl-ui">
+<div class="top-zone" id="fireZone">FIRE</div>
+<div class="bottom-bar">
+<button id="calibrateBtn">CONNECT &amp; CALIBRATE</button>
+<button id="recenterBtn">RE-CENTER AIM</button>
+<button id="reloadBtn">RELOAD</button>
+</div>
+</div>
+<div class="status" id="status">Waiting...</div>
+</div>
+</div>
+</body>
+</html>
